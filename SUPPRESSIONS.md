@@ -105,7 +105,7 @@ dependencyCheckSuppressions := SuppressionSettings(
 ```
 
 Both CPEs and `vulnerabilityNames` need to be DependencyCheck's `PropertyType`. That's why we use the extension method
-`.toPropertyType()` in the example above. If that's too cumbersome, you can import implicit conversions that will do
+`.toPropertyType()` in the example above. If that's too cumbersome, you can use implicit conversions that will do
 the trick for both Strings and Regexes.
 
 ```scala
